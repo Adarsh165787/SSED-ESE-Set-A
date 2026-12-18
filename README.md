@@ -213,3 +213,52 @@ An example error-rate expression, if the relevant metric labels are available:
 ---
 
 Best of Luck
+
+---
+
+## Implementation & Submission Documentation (Adarsh Kumar — 202401100300012)
+
+- **Student:** Adarsh Kumar (`202401100300012`), CSE AI (Third Year), KIET Group of Institutions
+- **Personal Fork:** [https://github.com/Adarsh165787/SSED-ESE-Set-A](https://github.com/Adarsh165787/SSED-ESE-Set-A)
+- **Docker Hub Images:**
+  - Backend: `adarsh165787/bookstore-backend:1.0.0` ([Docker Hub](https://hub.docker.com/r/adarsh165787/bookstore-backend))
+  - Frontend: `adarsh165787/bookstore-frontend:1.0.0` ([Docker Hub](https://hub.docker.com/r/adarsh165787/bookstore-frontend))
+
+### Quick Setup & Reproduction Steps
+
+1. **Build & Push Docker Images**
+   ```bash
+   docker build -t adarsh165787/bookstore-backend:1.0.0 -t adarsh165787/bookstore-backend:latest ./backend
+   docker build -t adarsh165787/bookstore-frontend:1.0.0 -t adarsh165787/bookstore-frontend:latest ./frontend
+   docker push adarsh165787/bookstore-backend:1.0.0
+   docker push adarsh165787/bookstore-frontend:1.0.0
+   ```
+
+2. **Deploy Online Bookstore on Kubernetes (Minikube)**
+   ```bash
+   minikube start
+   minikube addons enable ingress
+   minikube addons enable metrics-server
+   kubectl apply -f k8s/
+   kubectl get all,cm,secret,pvc,ingress,hpa -n bookstore
+   ```
+
+3. **Deploy Prometheus, kube-state-metrics & Grafana Monitoring Stack**
+   ```bash
+   kubectl apply -f k8s/monitoring/
+   kubectl get all -n monitoring
+   ```
+
+4. **Application & Monitoring URLs (Local Port-Forward / NodePort)**
+   - **Bookstore Frontend:** `http://127.0.0.1:8880` (`kubectl port-forward -n bookstore svc/frontend 8880:80`) or NodePort `:30180`
+   - **Prometheus UI:** `http://127.0.0.1:9091` (`kubectl port-forward -n monitoring svc/prometheus 9091:9090`) or NodePort `:30090`
+   - **Grafana UI:** `http://127.0.0.1:3001` (`kubectl port-forward -n monitoring svc/grafana 3001:3000`) or NodePort `:30300`
+
+5. **Deliverables & Evidence Locations**
+   - Written Answers & PromQL Explanations: [EXAM_ANSWERS.md](EXAM_ANSWERS.md)
+   - Submission Summary: [SUBMISSION.md](SUBMISSION.md)
+   - Final Submission PDF: [SSED_ESE_Set_A_Final_Submission.pdf](SSED_ESE_Set_A_Final_Submission.pdf)
+   - Grafana Dashboard Export: [grafana/online-bookstore-dashboard.json](grafana/online-bookstore-dashboard.json)
+   - Prometheus Scrape Config: [prometheus/prometheus.yml](prometheus/prometheus.yml)
+   - Screenshots & Verification Reports: `submission/screenshots/` and `submission/evidence/`
+
