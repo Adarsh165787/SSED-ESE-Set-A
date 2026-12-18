@@ -250,16 +250,17 @@ Best of Luck
    kubectl get all -n monitoring
    ```
 
-4. **Application & Monitoring URLs (Local Port-Forward / NodePort)**
-   - **Bookstore Frontend:** `http://127.0.0.1:8880` (`kubectl port-forward -n bookstore svc/frontend 8880:80`) or NodePort `:30180`
-   - **Prometheus UI:** `http://127.0.0.1:9091` (`kubectl port-forward -n monitoring svc/prometheus 9091:9090`) or NodePort `:30090`
-   - **Grafana UI:** `http://127.0.0.1:3001` (`kubectl port-forward -n monitoring svc/grafana 3001:3000`) or NodePort `:30300`
+4. **Application & Monitoring URLs (Local Minikube Environment)**
+   - **Online Bookstore Application:** `http://127.0.0.1:8880` (`kubectl port-forward -n bookstore svc/frontend 8880:80`) or NodePort `:30180`
+   - **Grafana Dashboard (Online Bookstore Monitoring):** `http://127.0.0.1:3001/d/online-bookstore-monitoring/online-bookstore-monitoring` (`kubectl port-forward -n monitoring svc/grafana 3001:3000`) or NodePort `:30300`
+   - **Grafana Alert Rules:** `http://127.0.0.1:3001/alerting/list` (Rule View: `http://127.0.0.1:3001/alerting/grafana/bookstore-5xx-alert/view`)
+   - **Prometheus Query Interface:** `http://127.0.0.1:9091/graph` (`kubectl port-forward -n monitoring svc/prometheus 9091:9090`) or NodePort `:30090`
+   - **Prometheus Targets Page:** `http://127.0.0.1:9091/targets`
 
 5. **Deliverables & Evidence Locations**
-   - Written Answers & PromQL Explanations: [EXAM_ANSWERS.md](EXAM_ANSWERS.md)
    - Submission Summary: [SUBMISSION.md](SUBMISSION.md)
    - Final Submission PDF: [SSED_ESE_Set_A_Final_Submission.pdf](SSED_ESE_Set_A_Final_Submission.pdf)
    - Grafana Dashboard Export: [grafana/online-bookstore-dashboard.json](grafana/online-bookstore-dashboard.json)
    - Prometheus Scrape Config: [prometheus/prometheus.yml](prometheus/prometheus.yml)
-   - Screenshots & Verification Reports: `submission/screenshots/` and `submission/evidence/`
+   - Screenshots & Evidence: `submission/screenshots/` and `submission/evidence/`
 
