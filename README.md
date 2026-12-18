@@ -220,9 +220,10 @@ Best of Luck
 
 - **Student:** Adarsh Kumar (`202401100300012`), CSE AI (Third Year), KIET Group of Institutions
 - **Personal Fork:** [https://github.com/Adarsh165787/SSED-ESE-Set-A](https://github.com/Adarsh165787/SSED-ESE-Set-A)
+- **Submitted Pull Request:** [https://github.com/atindeRR/SSED-ESE-Set-A/pull/71](https://github.com/atindeRR/SSED-ESE-Set-A/pull/71)
 - **Docker Hub Images:**
-  - Backend: `adarsh165787/bookstore-backend:1.0.0` ([Docker Hub](https://hub.docker.com/r/adarsh165787/bookstore-backend))
-  - Frontend: `adarsh165787/bookstore-frontend:1.0.0` ([Docker Hub](https://hub.docker.com/r/adarsh165787/bookstore-frontend))
+  - Backend (`1.0.0`, `latest`): [https://hub.docker.com/r/adarsh165787/bookstore-backend](https://hub.docker.com/r/adarsh165787/bookstore-backend)
+  - Frontend (`1.0.0`, `latest`): [https://hub.docker.com/r/adarsh165787/bookstore-frontend](https://hub.docker.com/r/adarsh165787/bookstore-frontend)
 
 ### Quick Setup & Reproduction Steps
 

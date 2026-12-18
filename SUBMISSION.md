@@ -10,6 +10,9 @@
 | **College** | KIET Group of Institutions |
 | **GitHub Username** | Adarsh165787 |
 | **Personal Fork** | [https://github.com/Adarsh165787/SSED-ESE-Set-A](https://github.com/Adarsh165787/SSED-ESE-Set-A) |
+| **Pull Request** | [https://github.com/atindeRR/SSED-ESE-Set-A/pull/71](https://github.com/atindeRR/SSED-ESE-Set-A/pull/71) |
+| **Docker Hub Backend** | [https://hub.docker.com/r/adarsh165787/bookstore-backend](https://hub.docker.com/r/adarsh165787/bookstore-backend) (`1.0.0`, `latest`) |
+| **Docker Hub Frontend** | [https://hub.docker.com/r/adarsh165787/bookstore-frontend](https://hub.docker.com/r/adarsh165787/bookstore-frontend) (`1.0.0`, `latest`) |
 
 ---
 
@@ -29,10 +32,11 @@
 
 ---
 
-## Automated Verification Results
+## Automated Technical Verification Results (Local Script)
 
-- **Total Checks:** 33
-- **Passed:** 33 (100%)
+- **Script:** Locally authored `verify_all.ps1` (distinct from official faculty evaluation)
+- **Checks Executed:** 33
+- **Passed:** 33
 - **Failed:** 0
 - **Skipped:** 0
 - **Verification Reports:**
